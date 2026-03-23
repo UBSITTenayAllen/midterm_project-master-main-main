@@ -1,0 +1,119 @@
+/* ====== General Styles ====== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Headings ====== */
+h3, h4, h2 {
+  color: #0d6efd; /* Bootstrap primary blue */
+  margin-bottom: 0.8rem;
+}
+
+h2 code {
+  background-color: #e2e3e5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  color: #d63384; /* Pink accent for code */
+}
+
+/* ====== Paragraphs ====== */
+p.lead {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+p {
+  margin-bottom: 0.8rem;
+}
+
+/* ====== Lists ====== */
+ul, ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* ====== Cards ====== */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.card-header {
+  background-color: #0dcaf0; /* info color */
+  color: #fff;
+  font-weight: bold;
+  padding: 0.8rem 1.2rem;
+  font-size: 1.1rem;
+}
+
+.card-body {
+  padding: 1rem 1.5rem;
+}
+
+.card-title {
+  color: #0d6efd;
+  margin-bottom: 0.8rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* ====== Interpolation Elements ====== */
+strong {
+  color: #198754; /* green accent for values */
+}
+
+pre {
+  background-color: #f8f9fa;
+  border-left: 5px solid #0d6efd;
+  padding: 1rem;
+  border-radius: 5px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+
+/* ====== Form Elements ====== */
+select.form-select {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+select.form-select:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem 1rem;
+  }
+}

@@ -1,0 +1,158 @@
+/* ====== TWO-WAY BINDING SECTION ====== */
+
+/* Card styling (red theme) */
+.card.bg-danger {
+  background-color: #dc3545; /* Bootstrap danger red */
+  color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card.bg-danger .card-header {
+  background-color: #b02a37;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.2rem;
+}
+
+.card.bg-danger .card-body {
+  background-color: #dc3545;
+  padding: 1rem 1.5rem;
+}
+
+.card.bg-danger h4.card-title {
+  color: #f8d7da; /* lighter red for titles */
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraphs and code */
+.card.bg-danger p {
+  color: #fce2e2;
+  margin-bottom: 0.6rem;
+}
+
+.card.bg-danger code {
+  background-color: #f5c2c7;
+  color: #842029;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Inputs, selects, sliders */
+.card.bg-danger input.form-control,
+.card.bg-danger select.form-select,
+.card.bg-danger input[type="range"] {
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #842029;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+.card.bg-danger input[type="color"] {
+  width: 50px;
+  height: 35px;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border: none;
+  cursor: pointer;
+}
+
+/* Color swatch preview */
+.color-swatch {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Radio buttons and checkboxes */
+.card.bg-danger .form-check-label {
+  color: #fce2e2;
+}
+
+.card.bg-danger .form-check-input:checked {
+  background-color: #842029;
+  border-color: #842029;
+}
+
+/* Buttons */
+.card.bg-danger button.btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.card.bg-danger button.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Table styling */
+.card.bg-danger table.table {
+  margin-top: 1rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card.bg-danger table.table th,
+.card.bg-danger table.table td {
+  vertical-align: middle;
+}
+
+.card.bg-danger table.table-hover tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Modal styling overrides */
+.modal-content {
+  border-radius: 8px;
+}
+
+.modal-header {
+  background-color: #b02a37;
+  color: #ffffff;
+}
+
+.modal-body input.form-control {
+  margin-bottom: 0.5rem;
+}
+
+.modal-footer button.btn-primary {
+  background-color: #842029;
+  border-color: #842029;
+}
+
+/* Profile summary */
+.profile-summary {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #f5c2c7;
+  color: #842029;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card.bg-danger {
+    padding: 1rem;
+  }
+
+  .card.bg-danger button.btn,
+  .card.bg-danger input.form-control,
+  .card.bg-danger select.form-select {
+    width: 100%;
+  }
+
+  input[type="range"] {
+    width: 100%;
+  }
+}

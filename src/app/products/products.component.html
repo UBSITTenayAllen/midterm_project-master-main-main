@@ -1,0 +1,36 @@
+<h2>Product List</h2>
+
+<div class="search-bar" style="margin-bottom: 10px;">
+  <label>
+    Search:
+    <input
+      type="text"
+      [value]="searchTerm"
+      (input)="searchTerm = $any($event.target).value"
+      placeholder="Search by name, status, or category" />
+  </label>
+</div>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for(product of filteredProducts; track product.id){
+      <tr>
+        <td>{{ product.id }}</td>
+        <td>{{ product.name }}</td>
+        <td>{{ product.status }}</td>
+        <td>
+          <button (click)="viewProductDetails(product)">View</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

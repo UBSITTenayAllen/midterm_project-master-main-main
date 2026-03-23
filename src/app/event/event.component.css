@@ -1,0 +1,162 @@
+/* ====== EVENT BINDING SECTION ====== */
+
+/* Card styling for Event Binding (blue theme) */
+.card.bg-primary {
+  background-color: #0d6efd; /* Bootstrap primary blue */
+  color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card.bg-primary .card-header {
+  background-color: #084298;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.2rem;
+}
+
+.card.bg-primary .card-body {
+  background-color: #0d6efd;
+  padding: 1rem 1.5rem;
+}
+
+.card.bg-primary h4.card-title {
+  color: #cfe2ff; /* lighter blue for titles */
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraphs and code */
+.card.bg-primary p {
+  color: #e7f1ff;
+  margin-bottom: 0.6rem;
+}
+
+.card.bg-primary code {
+  background-color: #cfe2ff;
+  color: #084298;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Preformatted code blocks */
+.card.bg-primary pre {
+  background-color: #cfe2ff;
+  color: #084298;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #084298;
+}
+
+/* Buttons */
+.card.bg-primary button.btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  margin-bottom: 0.5rem;
+}
+
+.card.bg-primary button.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.card.bg-primary input.form-control {
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #084298;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+/* Mouse tracking area */
+.mouse-tracker {
+  margin-top: 0.5rem;
+  padding: 1rem;
+  background-color: #cfe2ff;
+  color: #084298;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px dashed #084298;
+  min-height: 80px;
+  cursor: crosshair;
+}
+
+/* Double-click and right-click areas */
+.dblclick-area,
+.rightclick-area {
+  margin-top: 0.8rem;
+  padding: 1rem;
+  background-color: #cfe2ff;
+  color: #084298;
+  border-radius: 6px;
+  border: 1px solid #084298;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dblclick-area:hover,
+.rightclick-area:hover {
+  background-color: #b6d4fe;
+}
+
+/* Event log */
+.event-log {
+  margin-top: 1rem;
+  max-height: 150px;
+  overflow-y: auto;
+  background-color: #e9f2ff;
+  color: #084298;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #084298;
+  font-size: 0.9rem;
+}
+
+.event-log p {
+  margin: 0.2rem 0;
+}
+
+/* Select elements */
+.card.bg-primary select.form-select {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #084298;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.card.bg-primary select.form-select:focus {
+  outline: none;
+  border-color: #084298;
+  box-shadow: 0 0 5px rgba(8, 66, 152, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card.bg-primary {
+    padding: 1rem;
+  }
+
+  .card.bg-primary button.btn {
+    width: 100%;
+  }
+
+  .card.bg-primary input.form-control,
+  .card.bg-primary select.form-select {
+    width: 100%;
+  }
+}

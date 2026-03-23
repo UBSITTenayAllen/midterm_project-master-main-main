@@ -1,0 +1,24 @@
+<div class="user-products-container">
+  <!-- Search bar -->
+  <div class="search-bar">
+    <input
+      type="text"
+      [placeholder]="searchPlaceholder"
+      [(ngModel)]="searchTerm" />
+  </div>
+
+  <!-- Products list -->
+  <div class="products-list" *ngIf="filteredByProducts.length; else noResults">
+    <div class="product-card" *ngFor="let product of filteredByProducts">
+      <h3>{{ product.name }}</h3>
+      <p><strong>Category:</strong> {{ product.category }}</p>
+      <p><strong>Price:</strong> {{ product.price | currency }}</p>
+      <p><strong>Status:</strong> {{ product.status }}</p>
+      <a [routerLink]="['/products', product.id]" class="view-btn">View</a>
+    </div>
+  </div>
+
+  <ng-template #noResults>
+    <p>No products found.</p>
+  </ng-template>
+</div>
