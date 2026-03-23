@@ -9,7 +9,7 @@ import { Component } from '@angular/core';
 })
 export class HomeComponent {
 
-  appTitle: string = 'Welcome to Angular 20';
+  appTitle: string = 'Midterm Project';
   userImageUrl: string = 'https://via.placeholder.com/150';
   isHighlighted: boolean = true;
   currentDate: Date = new Date();

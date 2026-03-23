@@ -1,2 +1,41 @@
-<!-- Text Property Binding -->
-<h1 [innerText]="'Midterm Project'"></h1>
+<div class="container mt-4 mb-5">
+  <h1 class="mb-2" [innerText]="appTitle"></h1>
+  <p class="lead text-secondary">
+    Built with Angular — exploring ideas from <strong>computer science</strong> in a real web app.
+  </p>
+
+  <div class="card border shadow-sm mb-4">
+    <div class="card-header bg-light border-bottom">
+      <h2 class="h5 mb-0">Computer Science on this site</h2>
+    </div>
+    <div class="card-body">
+      <p class="mb-3">
+        Computer science is the study of computation, information, and how we design systems that are
+        correct, efficient, and useful. This project ties several of those ideas together:
+      </p>
+      <ul class="mb-0">
+        <li>
+          <strong>Data structures &amp; models</strong> — Tasks are represented as typed objects (our
+          <code>Task</code> model), similar to how CS uses structs and records to organize information.
+        </li>
+        <li>
+          <strong>Algorithms &amp; state</strong> — Listing, filtering, updating, and deleting tasks are
+          classic CRUD operations: well-defined steps over a collection of data.
+        </li>
+        <li>
+          <strong>Human–computer interaction</strong> — Forms, navigation, and clear layouts help users
+          manage work without thinking about the code underneath.
+        </li>
+        <li>
+          <strong>Software engineering</strong> — Components, services, and routing separate concerns so
+          the app stays easier to read, test, and extend.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="text-muted small mb-0">
+    Whether you care about theory, systems, or building products, CS provides the language and tools to
+    reason about problems — and apps like this one are where those ideas meet the browser.
+  </p>
+</div>
