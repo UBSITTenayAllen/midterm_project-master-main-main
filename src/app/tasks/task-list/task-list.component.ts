@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { TaskService } from '../../services/task.service';
-import { Task, TaskStatus } from '../../models/task.interface';
+import { Task, TaskStatus } from '../../models/task.model';
 
 @Component({
   selector: 'app-task-list',

@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { Task, TaskPriority, TaskStatus } from '../models/task.interface';
+import { Task, TaskPriority, TaskStatus } from '../models/task.model';
 
 @Injectable({
   providedIn: 'root'

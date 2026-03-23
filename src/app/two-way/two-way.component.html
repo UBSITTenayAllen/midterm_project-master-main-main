@@ -3,8 +3,8 @@
     <p>Two-way binding allows you to synchronize data between the component and the template in both directions.
     <p>When you use two-way binding with <code>[(ngModel)]</code>, any changes made to the input field will automatically update the corresponding property in the component, and any changes to that property in the component will automatically update the input field in the template.</p>
 
-    <div class="card text-white bg-danger mb-3">
-      <div class="card-header">Examples</div>
+    <div class="card border shadow-sm bg-white text-dark mb-3">
+      <div class="card-header bg-light border-bottom">Examples</div>
       <div class="card-body">
     <input type="text" [(ngModel)]="twoWName" class="form-control" placeholder="Enter text here..." />
     <p>You entered: {{ twoWName }}</p>
@@ -82,7 +82,7 @@
 
 
 
-<table class="table table-dark table-striped table-hover">
+<table class="table table-striped table-hover">
   <thead>
     <tr>
       <th scope="col">ID</th>

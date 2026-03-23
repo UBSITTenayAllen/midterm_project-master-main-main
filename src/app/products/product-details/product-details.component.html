@@ -1,12 +1,12 @@
 <div class="container mt-4">
-  <div class="card" style="background-color: #0ff193; border: 2px solid #e651a8;">
-    <div class="card-header bg-success text-white">
+  <div class="card border shadow-sm bg-white">
+    <div class="card-header bg-light text-dark border-bottom">
       <h3>Product Details</h3>
     </div>
     <div class="card-body">
       @if (product) {
         @if (!isEditing) {
-          <table class="table table-dark mb-0">
+          <table class="table table-bordered mb-0">
             <tbody>
               <tr>
                 <th scope="row">ID</th>
@@ -54,7 +54,7 @@
           </div>
         } @else {
           <form #productForm="ngForm" (ngSubmit)="save()">
-            <table class="table table-dark mb-0">
+            <table class="table table-bordered mb-0">
               <tbody>
                 <tr>
                   <th scope="row">ID</th>
@@ -65,7 +65,7 @@
                   <td>
                     <input
                       type="text"
-                      class="form-control bg-dark text-white border-0"
+                      class="form-control"
                       name="name"
                       [(ngModel)]="product.name" />
                   </td>
@@ -75,7 +75,7 @@
                   <td>
                     <input
                       type="text"
-                      class="form-control bg-dark text-white border-0"
+                      class="form-control"
                       name="category"
                       [(ngModel)]="product.category" />
                   </td>
@@ -84,10 +84,10 @@
                   <th scope="row">Price</th>
                   <td>
                     <div class="input-group">
-                      <span class="input-group-text bg-dark text-white border-0">₱</span>
+                      <span class="input-group-text">₱</span>
                       <input
                         type="number"
-                        class="form-control bg-dark text-white border-0"
+                        class="form-control"
                         name="price"
                         [(ngModel)]="product.price" />
                     </div>
@@ -98,7 +98,7 @@
                   <td>
                     <input
                       type="number"
-                      class="form-control bg-dark text-white border-0"
+                      class="form-control"
                       name="stock"
                       [(ngModel)]="product.stock" />
                   </td>
@@ -108,7 +108,7 @@
                   <td>
                     <input
                       type="text"
-                      class="form-control bg-dark text-white border-0"
+                      class="form-control"
                       name="status"
                       [(ngModel)]="product.status" />
                   </td>
@@ -118,7 +118,7 @@
                   <td>
                     <textarea
                       rows="3"
-                      class="form-control bg-dark text-white border-0"
+                      class="form-control"
                       name="description"
                       [(ngModel)]="product.description"></textarea>
                   </td>
@@ -132,7 +132,7 @@
                         step="0.1"
                         min="0"
                         max="5"
-                        class="form-control bg-dark text-white border-0 d-inline-block w-auto me-2"
+                        class="form-control d-inline-block w-auto me-2"
                         name="rating"
                         [(ngModel)]="product.rating" />
                       ⭐

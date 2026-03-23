@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { NaviComponent } from './comps/navi/navi.component';
+import { NavbarComponent } from './comps/navbar/navbar.component';
 import { ProductsComponent } from './products/products.component';
 
 @Component({
@@ -8,7 +8,7 @@ import { ProductsComponent } from './products/products.component';
   standalone: true,
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.css'],
-  imports: [NaviComponent, ProductsComponent, RouterOutlet]
+  imports: [NavbarComponent, ProductsComponent, RouterOutlet]
 })
 export class AppComponent {
   title = 'my-app';

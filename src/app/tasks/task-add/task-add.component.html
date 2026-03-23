@@ -1,8 +1,8 @@
 <div class="container mt-4">
   <div class="card task-card">
-    <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+    <div class="card-header bg-light text-dark border-bottom d-flex justify-content-between align-items-center">
       <h3 class="mb-0">New task</h3>
-      <a routerLink="/tasks" class="btn btn-light btn-sm">Cancel</a>
+      <a routerLink="/tasks" class="btn btn-outline-secondary btn-sm">Cancel</a>
     </div>
     <div class="card-body">
       <form #f="ngForm" (ngSubmit)="submit()">
@@ -11,7 +11,7 @@
           <input
             id="task-title"
             type="text"
-            class="form-control bg-dark text-white border-secondary"
+            class="form-control"
             name="title"
             required
             [(ngModel)]="title"
@@ -22,7 +22,7 @@
           <textarea
             id="task-desc"
             rows="4"
-            class="form-control bg-dark text-white border-secondary"
+            class="form-control"
             name="description"
             [(ngModel)]="description"
             placeholder="Details"></textarea>
@@ -33,7 +33,7 @@
             <input
               id="task-due"
               type="date"
-              class="form-control bg-dark text-white border-secondary"
+              class="form-control"
               name="dueDate"
               required
               [(ngModel)]="dueDate" />
@@ -42,7 +42,7 @@
             <label class="form-label" for="task-status">Status</label>
             <select
               id="task-status"
-              class="form-select bg-dark text-white border-secondary"
+              class="form-select"
               name="status"
               [(ngModel)]="status">
               @for (s of statusOptions; track s) {
@@ -54,7 +54,7 @@
             <label class="form-label" for="task-priority">Priority</label>
             <select
               id="task-priority"
-              class="form-select bg-dark text-white border-secondary"
+              class="form-select"
               name="priority"
               [(ngModel)]="priority">
               @for (p of priorityOptions; track p) {

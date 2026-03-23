@@ -3,16 +3,16 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { TaskService } from '../../services/task.service';
-import { TaskPriority, TaskStatus } from '../../models/task.interface';
+import { TaskPriority, TaskStatus } from '../../models/task.model';
 
 @Component({
-  selector: 'app-task-form',
+  selector: 'app-task-add',
   standalone: true,
   imports: [CommonModule, FormsModule, RouterLink],
-  templateUrl: './task-form.component.html',
-  styleUrls: ['./task-form.component.css']
+  templateUrl: './task-add.component.html',
+  styleUrls: ['./task-add.component.css']
 })
-export class TaskFormComponent {
+export class TaskAddComponent {
   title = '';
   description = '';
   dueDate = '';

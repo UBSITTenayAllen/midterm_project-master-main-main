@@ -1,0 +1,80 @@
+@if (task) {
+  <form #taskForm="ngForm" (ngSubmit)="save()">
+    <table class="table table-bordered mb-0">
+      <tbody>
+        <tr>
+          <th scope="row">ID</th>
+          <td>{{ task.id }}</td>
+        </tr>
+        <tr>
+          <th scope="row">Title</th>
+          <td>
+            <input
+              type="text"
+              class="form-control"
+              name="title"
+              required
+              [(ngModel)]="task.title" />
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Description</th>
+          <td>
+            <textarea
+              rows="4"
+              class="form-control"
+              name="description"
+              [(ngModel)]="task.description"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Due date</th>
+          <td>
+            <input
+              type="date"
+              class="form-control"
+              name="dueDate"
+              [(ngModel)]="task.dueDate" />
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Status</th>
+          <td>
+            <select
+              class="form-select"
+              name="status"
+              [(ngModel)]="task.status">
+              @for (s of statusOptions; track s) {
+                <option [ngValue]="s">{{ s }}</option>
+              }
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Priority</th>
+          <td>
+            <select
+              class="form-select"
+              name="priority"
+              [(ngModel)]="task.priority">
+              @for (p of priorityOptions; track p) {
+                <option [ngValue]="p">{{ p }}</option>
+              }
+            </select>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="mt-3 d-flex flex-wrap gap-2">
+      <button type="submit" class="btn btn-primary" [disabled]="taskForm.invalid">Save</button>
+      <a [routerLink]="['/tasks', task.id]" class="btn btn-secondary">Cancel</a>
+      <button type="button" class="btn btn-success" (click)="goBack()">Back to list</button>
+    </div>
+    @if (saved) {
+      <div class="alert alert-success mt-3 mb-0">Changes saved successfully.</div>
+    }
+    @if (errorMessage) {
+      <div class="alert alert-danger mt-3 mb-0">{{ errorMessage }}</div>
+    }
+  </form>
+}
